@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a photoshoot | KayPixels</title>
+<meta name="description" content="Send KayPixels an enquiry or book by WhatsApp.">
+<link rel="icon" href="assets/logo/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="index.html">KayPixels</a>
+<button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+<nav id="menu"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html" aria-current="page">Contact</a><a class="btn" href="contact.html">Book a session</a></nav>
+</header>
+<main id="main">
+<section class="split top"><div><h1>Book a photoshoot</h1><p>Send the details, or message me directly.</p><p><a class="btn dark" data-link="whatsapp" target="_blank" rel="noopener">Book on WhatsApp</a></p><p><a class="link" data-link="instagram" target="_blank" rel="noopener">Instagram</a></p><p><a class="link" data-link="email">Email me</a></p></div><form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"><label>Your name<input name="name" type="text" required></label><label>Email address<input name="email" type="email" required></label><label>Phone number<input name="phone" type="tel" required pattern="[0-9+() \-]{7,20}" title="7 to 20 digits; spaces and + are fine"></label><label>Type of photography<select name="type" required><option value="">Choose one</option><option>Birthday</option><option>Event</option><option>Portrait</option><option>Brand &amp; Lifestyle</option></select></label><label>Event date<input name="date" type="date" required></label><label>Event location<input name="location" type="text" required></label><label>Additional message<textarea name="message" rows="4"></textarea></label><button class="btn dark">Send enquiry</button><p id="status" role="status"></p></form></section>
+</main>
+<footer>
+<a class="logo" href="index.html">KayPixels</a>
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<p><a data-link="tiktok" target="_blank" rel="noopener">Tiktok</a> <a data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a> <a data-link="email">Email</a></p>
+<p>© <span id="year">2026</span> KayPixels. All rights reserved.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
