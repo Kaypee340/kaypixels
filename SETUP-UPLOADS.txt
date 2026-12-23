@@ -1,0 +1,15 @@
+ONE-TIME SETUP
+1. Create a free account and project at supabase.com.
+2. Authentication > Users > Add user: your email and a strong password.
+3. Authentication settings: turn OFF "Allow new users to sign up".
+4. Storage > New bucket: name it  photos  and switch on "Public bucket".
+5. SQL Editor: replace YOU@EXAMPLE.COM with your login email, then run:
+
+create policy "view photos" on storage.objects for select using (bucket_id = 'photos');
+create policy "owner uploads" on storage.objects for insert to authenticated
+  with check (bucket_id = 'photos' and auth.jwt()->>'email' = 'YOU@EXAMPLE.COM');
+create policy "owner deletes" on storage.objects for delete to authenticated
+  using (bucket_id = 'photos' and auth.jwt()->>'email' = 'YOU@EXAMPLE.COM');
+
+6. Project Settings > API: copy the Project URL and anon public key into js/cloud-config.js.
+7. Re-upload the site to your host, then open yoursite.com/admin.html

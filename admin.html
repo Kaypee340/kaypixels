@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Upload photos | KayPixels</title><link rel="stylesheet" href="css/style.css">
+<style>[hidden]{display:none!important}section{max-width:40rem;margin:auto}#list{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0}</style></head>
+<body><section><h1>Your photos</h1><p id="msg" role="status"></p>
+<form id="login" hidden><label>Email<input id="email" type="email" required></label><label>Password<input id="password" type="password" required></label><button class="btn dark">Log in</button></form>
+<div id="panel" hidden><form id="upload"><label>Category<select id="folder"><option value="portraits">Portraits</option><option value="events">Events</option><option value="lifestyle">Brand & Lifestyle</option></select></label><label>Photos<input id="files" type="file" accept="image/*" multiple required></label><button id="send" class="btn dark">Upload photos</button></form>
+<div id="list"></div><button id="out" class="btn">Log out</button></div></section>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/cloud-config.js"></script>
+<script src="js/admin.js"></script></body></html>

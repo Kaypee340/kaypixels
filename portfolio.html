@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | KayPixels</title>
+<meta name="description" content="Browse KayPixels portrait, event and brand photographs.">
+<link rel="icon" href="assets/logo/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="index.html">KayPixels</a>
+<button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+<nav id="menu"><a href="index.html">Home</a><a href="portfolio.html" aria-current="page">Portfolio</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a class="btn" href="contact.html">Book a session</a></nav>
+</header>
+<main id="main">
+<section><h1>Portfolio</h1><div class="filters" role="group" aria-label="Filter photos"><button data-filter="all"
+     aria-pressed="true">All</button><button data-filter="portraits" aria-pressed="false">Portraits</button>
+     <button data-filter="events" aria-pressed="false">Events</button><button data-filter="lifestyle" aria-pressed="false">
+        Brand & Lifestyle</button></div><div class="grid">
+    <button class="shot" data-cat="portraits" aria-label="Enlarge Portrait photo 1"><img src="assets/images/portraits/portraits-1.jpg" alt="Portrait photograph" loading="lazy"><span>Portrait</span></button>
+    <button class="shot" data-cat="portraits" aria-label="Enlarge Portrait photo 2"><img src="assets/images/portraits/portraits-2.jpg" alt="Portrait photograph" loading="lazy"><span>Portrait</span></button>
+    <button class="shot" data-cat="portraits" aria-label="Enlarge Portrait photo 3"><img src="assets/images/portraits/portraits-3.jpg" alt="Portrait photograph" loading="lazy"><span>Portrait</span></button>
+    <button class="shot" data-cat="portraits" aria-label="Enlarge Portrait photo 4"><img src="assets/images/portraits/portraits-4.jpg" alt="Portrait photograph" loading="lazy"><span>Portrait</span></button>
+    <button class="shot" data-cat="portraits" aria-label="Enlarge Portrait photo 5"><img src="assets/images/portraits/portraits-5.jpg" alt="Portrait photograph" loading="lazy"><span>Portrait</span></button>
+    <button class="shot" data-cat="portraits" aria-label="Enlarge Portrait photo 6"><img src="assets/images/portraits/portraits-6.jpg" alt="Portrait photograph" loading="lazy"><span>Portrait</span></button>
+
+    <button class="shot" data-cat="events" aria-label="Enlarge Event photo 1"><img src="assets/images/events/events-1.jpg" alt="Event photograph" loading="lazy"><span>Event</span></button>
+    <button class="shot" data-cat="events" aria-label="Enlarge Event photo 2"><img src="assets/images/events/events-2.jpg" alt="Event photograph" loading="lazy"><span>Event</span></button>
+    <button class="shot" data-cat="events" aria-label="Enlarge Event photo 3"><img src="assets/images/events/events-3.jpg" alt="Event photograph" loading="lazy"><span>Event</span></button>
+    <button class="shot" data-cat="events" aria-label="Enlarge Event photo 4"><img src="assets/images/events/events-4.JPG" alt="Event photograph" loading="lazy"><span>Event</span></button>
+    <button class="shot" data-cat="events" aria-label="Enlarge Event photo 5"><img src="assets/images/events/events-5.JPG" alt="Event photograph" loading="lazy"><span>Event</span></button>
+    <button class="shot" data-cat="events" aria-label="Enlarge Event photo 6"><img src="assets/images/events/events-6.JPG" alt="Event photograph" loading="lazy"><span>Event</span></button>
+
+    <button class="shot" data-cat="lifestyle" aria-label="Enlarge Brand and lifestyle photo 1"><img src="assets/images/lifestyle/lifestyle-1.jpg" alt="Brand and lifestyle photograph" loading="lazy"><span>Brand and lifestyle</span></button>
+    <button class="shot" data-cat="lifestyle" aria-label="Enlarge Brand and lifestyle photo 2"><img src="assets/images/lifestyle/lifestyle-2.jpg" alt="Brand and lifestyle photograph" loading="lazy"><span>Brand and lifestyle</span></button>
+    <button class="shot" data-cat="lifestyle" aria-label="Enlarge Brand and lifestyle photo 3"><img src="assets/images/lifestyle/lifestyle-3.jpg" alt="Brand and lifestyle photograph" loading="lazy"><span>Brand and lifestyle</span></button>
+    <button class="shot" data-cat="lifestyle" aria-label="Enlarge Brand and lifestyle photo 4"><img src="assets/images/lifestyle/lifestyle-4.jpg" alt="Brand and lifestyle photograph" loading="lazy"><span>Brand and lifestyle</span></button>
+    <button class="shot" data-cat="lifestyle" aria-label="Enlarge Brand and lifestyle photo 5"><img src="assets/images/lifestyle/lifestyle-5.jpg" alt="Brand and lifestyle photograph" loading="lazy"><span>Brand and lifestyle</span></button>
+    <button class="shot" data-cat="lifestyle" aria-label="Enlarge Brand and lifestyle photo 6"><img src="assets/images/lifestyle/lifestyle-6.jpg" alt="Brand and lifestyle photograph" loading="lazy"><span>Brand and lifestyle</span></button>
+    </div></section><section class="cta"><h2>Let’s Create Something Unforgettable.</h2><p>Have a moment worth capturing? Let’s talk about it.</p><a class="btn" href="contact.html">Book a Photoshoot</a></section>
+</main>
+<footer>
+<a class="logo" href="index.html">KayPixels</a>
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="portfolio.html" aria-current="page">Portfolio</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+<p><a data-link="instagram" target="_blank" rel="noopener">Instagram</a> <a data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a> <a data-link="email">Email</a></p>
+<p>© <span id="year">2026</span> KayPixels. All rights reserved.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/cloud-config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
