@@ -1,8 +1,8 @@
-// EDIT THESE with your real details
+
 const CONFIG = {
-  whatsapp: 'https://wa.me/2349133044787',                      // international format, digits only, e.g. 234XXXXXXXXXX
+  whatsapp: '2349133044787',                     
   email: 'kparohwoubiako@gmail.com',
-  tiktok: 'https://www.tiktok.com/@kaypee10_official?_r=1&_t=ZS-9CT3XCnwqud'  // add your handle
+  tiktok: 'https://www.tiktok.com/@kaypee10_official?_r=1&_t=ZS-9CT3XCnwqud' 
 };
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
