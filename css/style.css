@@ -3,6 +3,7 @@
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font:300 1rem/1.7 Inter,system-ui,sans-serif;background:var(--ivory);color:var(--ink)}
+body>:not(.skip):not(script){animation:page-enter .7s ease-out both}
 img{display:block;max-width:100%}
 a{color:inherit}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin-bottom:1rem}
@@ -32,6 +33,7 @@ nav a:hover,nav a[aria-current]{text-decoration:underline 1px var(--bronze);text
 .shot span{position:absolute;left:0;bottom:0;background:var(--ivory);padding:.3rem .8rem;font:400 .85rem Inter,sans-serif}
 .shot:hover img{transform:scale(1.04)}
 .shot[hidden]{display:none}
+@keyframes page-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes in{from{opacity:0}}
 .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0 2.5rem}
 .filters button{background:none;border:1px solid var(--ink);padding:.6rem 1.1rem;cursor:pointer;color:var(--ink)}
